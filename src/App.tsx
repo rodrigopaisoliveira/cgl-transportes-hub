@@ -8,6 +8,7 @@ import QuemSomos from "./pages/QuemSomos";
 import Servicos from "./pages/Servicos";
 import Contactos from "./pages/Contactos";
 import FAQ from "./pages/FAQ";
+import Privacidade from "./pages/Privacidade";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ const App = () => (
           <Route path="/servicos" element={<Servicos />} />
           <Route path="/contactos" element={<Contactos />} />
           <Route path="/faq" element={<FAQ />} />
+          <Route path="/privacidade" element={<Privacidade />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
