@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { MapPin, Phone, Mail, Clock, Send } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -437,8 +438,8 @@ const buildMailtoLink = () => {
                       htmlFor="privacy"
                       className="text-xs text-muted-foreground cursor-pointer"
                     >
-                      Concordo com o tratamento dos meus dados pessoais de acordo com a 
-                      Política de Privacidade e RGPD. <span className="text-destructive">*</span>
+                      Concordo com o tratamento dos meus dados pessoais de acordo com a{" "}
+                      <Link to="/privacidade" target="_blank" className="underline hover:text-foreground">Política de Privacidade</Link> e RGPD. <span className="text-destructive">*</span>
                     </label>
                   </div>
 

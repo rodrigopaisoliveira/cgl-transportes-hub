@@ -105,7 +105,7 @@ const Footer = () => {
               <h5 className="font-semibold text-xs uppercase tracking-wider mb-2">Prémios Conquistados</h5>
               <div className="text-xs text-primary-foreground/70">
                 <span>
-                          Fomos reconhecidos como **PME Líder** e destacamo-nos pela nossa excelência em serviços e inovação no mercado, procurando sempre superar as expectativas dos nossos clientes.
+                          Fomos reconhecidos como <strong>PME Líder</strong> e destacamo-nos pela nossa excelência em serviços e inovação no mercado, procurando sempre superar as expectativas dos nossos clientes.
                 </span>
               </div>
             </div>
@@ -119,9 +119,6 @@ const Footer = () => {
             <div className="flex gap-4">
               <Link to="/privacidade" className="hover:text-primary-foreground transition-colors">
                 Política de Privacidade
-              </Link>
-              <Link to="/termos" className="hover:text-primary-foreground transition-colors">
-                Termos e Condições
               </Link>
             </div>
           </div>
